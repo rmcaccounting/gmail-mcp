@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gmail-invoice-reader": {
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "cwd": "C:\\Users\\ricar\\Documents\\Accounting\\Gmail-MCP-Server"
+    }
+  }
+}
